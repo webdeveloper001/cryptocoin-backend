@@ -1,2 +1,4 @@
 *.pyc
 */settings.py
+config.bat
+node_modules
